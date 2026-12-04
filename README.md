@@ -77,7 +77,7 @@ See [docs/architecture.md](docs/architecture.md) for the design decisions in mor
 Requirements: Python 3.10+ and a [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
-git clone <this-repo-url> && cd WritingCoachAI
+git clone https://github.com/joanna88/WritingCoachAI.git && cd WritingCoachAI
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
